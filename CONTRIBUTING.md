@@ -22,7 +22,7 @@ source .venv/bin/activate  # Linux/macOS
 # .venv\Scripts\activate   # Windows
 
 # Install SDK in development mode with all optional extras
-pip install -e ".[dev,local]"
+pip install -e "[dev,local]"
 
 # Run SDK tests
 pytest tests/ -v
@@ -55,7 +55,7 @@ pytest tests/ -v
 6. **Update documentation** if your change affects the public API
 7. **Keep PRs focused** - one feature or fix per PR
 
-### Code Style
+## Code Style
 
 - **Formatting**: `black` with default settings
 - **Linting**: `ruff` with default settings
@@ -63,37 +63,12 @@ pytest tests/ -v
 - **Docstrings**: Required for all public classes and methods (Google style)
 - **Tests**: Required for all new features and bug fixes
 
-### Commit Messages
+## Commit Messages
 
 - Use clear, descriptive commit messages
 - Start with a verb: "Add", "Fix", "Update", "Remove"
-- Reference issue numbers: "Fix #123: handler tuple unpacking bug"
-
-## Project Structure
-
-```
-guardex/
-├── guardex/          # Client SDK (pip installable)
-│   ├── guard.py          # Main Guard class
-│   ├── client.py         # HTTP client
-│   ├── policy.py         # Policy configuration
-│   └── ...
-├── tests/                # SDK test suite
-└── docs/                 # Documentation (guides, notebooks, SDK reference)
-```
-
-## Branch Strategy
-
-This project uses **`main`** as the default branch. Open PRs against `main`.
-
-- Create a topic branch off `main` (e.g. `feat/pii-regex`, `fix/handler-tuple`).
-- Keep PRs small and focused - one feature or fix per PR.
-- Rebase (don't merge) `main` into your branch before requesting review.
-
-## Security
-
-If you discover a security vulnerability, **do NOT open a public issue**. Please see [SECURITY.md](SECURITY.md) for responsible disclosure instructions.
+- Reference issue numbers: "Fix #123: handler typo"
 
 ## License
 
-By contributing to GuardEx, you agree that your contributions will be licensed under the [Apache License 2.0](LICENSE).
+By contributing, you agree that your contributions will be licensed under the project's MIT License.
