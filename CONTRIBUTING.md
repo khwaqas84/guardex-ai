@@ -22,7 +22,7 @@ source .venv/bin/activate  # Linux/macOS
 # .venv\Scripts\activate   # Windows
 
 # Install SDK in development mode with all optional extras
-pip install -e ".[dev,local]"
+pip install -e "[dev,local]"
 
 # Run SDK tests
 pytest tests/ -v
@@ -54,6 +54,16 @@ pytest tests/ -v
 5. **Follow the code style**: we use `black` for formatting and `ruff` for linting
 6. **Update documentation** if your change affects the public API
 7. **Keep PRs focused** - one feature or fix per PR
+
+### Development Workflow
+
+- Install the pre‑commit hooks to automatically run formatting and linting checks before each commit:
+  ```bash
+  pip install pre-commit
+  pre-commit install
+  ```
+- The CI pipeline runs the full test suite, linting (`ruff`), and type checking (`mypy`). Ensure all checks pass locally before pushing.
+- Rebase `main` onto your branch and resolve any conflicts before opening the PR.
 
 ### Code Style
 
